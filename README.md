@@ -279,7 +279,7 @@ private :
     const status_update_t upd = cmd.decode< status_update_t >();
   }
 };
-```cpp
+```
 
 A call to `topic_subscriber_t<TAG>::subscribe` can be shortened if there is an
 alias like that:
